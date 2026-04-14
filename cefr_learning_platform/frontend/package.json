@@ -1,0 +1,54 @@
+{
+  "name": "cefr-learning-platform-frontend",
+  "version": "1.0.0",
+  "description": "Modern frontend for CEFR English Learning Platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "lint:fix": "eslint . --ext js,jsx --fix"
+  },
+  "dependencies": {
+    "@headlessui/react": "^1.7.15",
+    "@reduxjs/toolkit": "^2.11.2",
+    "axios": "^1.13.4",
+    "clsx": "^1.2.1",
+    "framer-motion": "^10.18.0",
+    "lucide-react": "^0.263.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.43.9",
+    "react-hot-toast": "^2.6.0",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^6.30.3",
+    "recharts": "^2.5.0",
+    "tailwind-merge": "^1.14.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/aspect-ratio": "^0.4.2",
+    "@tailwindcss/forms": "^0.5.11",
+    "@tailwindcss/typography": "^0.5.10",
+    "@types/react": "^18.0.28",
+    "@types/react-dom": "^18.0.11",
+    "@vitejs/plugin-react": "^4.0.0",
+    "autoprefixer": "^10.4.23",
+    "eslint": "^8.38.0",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.3.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19",
+    "vite": "^4.3.0"
+  },
+  "keywords": [
+    "react",
+    "tailwindcss",
+    "education",
+    "english-learning",
+    "cefr"
+  ],
+  "author": "CEFR Learning Platform Team",
+  "license": "MIT"
+}

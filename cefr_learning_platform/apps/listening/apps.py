@@ -1,0 +1,10 @@
+"""
+Django app configuration for listening app.
+"""
+from django.apps import AppConfig
+
+
+class ListeningConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'apps.listening'
+    verbose_name = 'Listening Practice'

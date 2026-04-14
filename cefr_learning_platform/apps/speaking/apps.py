@@ -1,0 +1,10 @@
+"""
+Django app configuration for speaking app.
+"""
+from django.apps import AppConfig
+
+
+class SpeakingConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'apps.speaking'
+    verbose_name = 'Speaking Practice'
